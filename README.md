@@ -17,4 +17,4 @@ I'm an Electronic Engineering student at Politecnico di Milano with a strong int
 #### 👾 Hackathon:
 - [TinyHack](https://github.com/michelemii/tiny_hack/tree/main/submissions/12-git-fetch-belayer): Developed an embedded real time attention monitoring system using the Arduino Nicla Vision, integrating TinyML based visual classification, IMU sensing, BLE distance estimation and WiFi communication through a finite state machine architecture.
 
-- [NASA Space Apps Challenge (Milan 2026)](https://github.com/michelemii/SpaceFlex)
+- [NASA Space Apps Challenge](https://github.com/michelemii/SpaceFlex): Designed a 4 channel surface EMG acquisition board for astronaut muscle activity monitoring, integrating a low noise analog front end, right leg drive, 24 bit simultaneous sampling ADC and ESP32 data streaming, validated in LTspice and laid out in KiCad.

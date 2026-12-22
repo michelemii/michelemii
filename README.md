@@ -7,6 +7,7 @@ I'm an Electronic Engineering student at Politecnico di Milano with a strong int
 
 
 #### 🎓 University projects (Politecnico di Milano):
+- [Analog electronics (final project)](https://github.com/michelemii/MachZehnder): Readout amplifier for a Mach Zehnder interferometer.
 - [Digital electronic system](https://github.com/michelemii/DES): VHDL repository for the digital electronic systems course, targeting a Xilinx Artix-7 board (Basys 3).
 - [Principle of Computer Architecture](https://github.com/michelemii/PCA): RISC-V Assembly repository for the Principles of Computer Architecture course.
 
